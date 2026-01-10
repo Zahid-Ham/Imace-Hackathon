@@ -1,5 +1,5 @@
 const firebaseConfig = {
-    apiKey: "YOUR_API_KEY",
+    apiKey: "AIzaSyDtuYr4icwQf2HsvByrCZeqbEex28lL6GI",
     authDomain: "genaihack-240d7.firebaseapp.com",
     projectId: "genaihack-240d7",
     storageBucket: "genaihack-240d7.firebasestorage.app",
